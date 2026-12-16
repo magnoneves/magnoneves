@@ -5,40 +5,44 @@
 Estudante de Engenharia da Computação na PUC-Campinas, interessado em desenvolvimento de software, sistemas, inteligência artificial e automação industrial.
 
 - 🔭 Desenvolvendo projetos próprios e aplicações Full Stack.
-- 🌱 Atualmente estudando Rust e explorando Machine Learning.
+- 🌱 Atualmente aprendendo Rust.
+- 🎯 Próximo objetivo: iniciar os estudos em Machine Learning.
 - ⚙️ Interesse em arquitetura de software, backend e integração de sistemas.
-- 🤖 Entusiasta de Inteligência Artificial, Machine Learning e automação.
 - 🎮 No tempo livre, gosto de jogar e trabalhar com modelagem 3D.
 
 ---
 
 ## 🛠️ Tecnologias e ferramentas
 
-### Linguagens
+### Linguagens de programação
 
-\<div>   \<img height="40" src="[https://skillicons.dev/icons?i=js,ts,rust,html,css](https://skillicons.dev/icons?i=js,ts,rust,html,css)" /> \</div>
+<div>
+  <img height="40" src="https://skillicons.dev/icons?i=js,ts,rust,html,css" />
+</div>
 
 ### Frontend
 
-\<div>
-&#x20; \<img height="40" src="[https://skillicons.dev/icons?i=vue,nuxt,vite,tailwind](https://skillicons.dev/icons?i=vue,nuxt,vite,tailwind)" />
-\</div>
+<div>
+  <img height="40" src="https://skillicons.dev/icons?i=vue,nuxt,vite,tailwind" />
+</div>
 
 ### Backend e bancos de dados
 
-\<div>
-&#x20; \<img height="40" src="[https://skillicons.dev/icons?i=nodejs,nestjs,mongodb,mysql,firebase](https://skillicons.dev/icons?i=nodejs,nestjs,mongodb,mysql,firebase)" />
-\</div>
+<div>
+  <img height="40" src="https://skillicons.dev/icons?i=nodejs,nestjs,mongodb,mysql,firebase" />
+</div>
 
-### Infraestrutura e ferramentas
+### Ferramentas e infraestrutura
 
-\<div>
-&#x20; \<img height="40" src="[https://skillicons.dev/icons?i=git,github,vscode,vercel,docker,postman](https://skillicons.dev/icons?i=git,github,vscode,vercel,docker,postman)" />
-\</div>
+<div>
+  <img height="40" src="https://skillicons.dev/icons?i=git,github,vscode,vercel,docker,postman" />
+</div>
 
-### Modelagem 3D e Game Development
+### Modelagem 3D e desenvolvimento de jogos
 
-\<div>   \<img height="40" src="[https://skillicons.dev/icons?i=blender,unreal](https://skillicons.dev/icons?i=blender,unreal)" /> \</div>
+<div>
+  <img height="40" src="https://skillicons.dev/icons?i=blender,unreal" />
+</div>
 
 ---
 
@@ -66,10 +70,10 @@ Projeto em planejamento voltado ao monitoramento industrial, com integração en
 
 ---
 
-## 🧠 Áreas de interesse e aprendizado
+## 🧠 Interesses e próximos objetivos
 
 - Machine Learning e Inteligência Artificial.
-- Rust e programação de sistemas.
+- Programação de sistemas com Rust.
 - Arquitetura de software e engenharia de backend.
 - Automação industrial e integração de sistemas.
 - Computação gráfica e desenvolvimento de jogos.
@@ -78,10 +82,7 @@ Projeto em planejamento voltado ao monitoramento industrial, com integração en
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
-
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=magnoneves&show_icons=true&theme=dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=magnoneves\&show_icons=true\&theme=dark\&hide_border=true)" />
-
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=magnoneves&layout=compact&theme=dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=magnoneves\&layout=compact\&theme=dark\&hide_border=true)" />
-
-\</div>
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=magnoneves&show_icons=true&theme=dark&hide_border=true" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=magnoneves&layout=compact&theme=dark&hide_border=true" />
+</div>
