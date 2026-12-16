@@ -1,81 +1,87 @@
 # Olá! Eu sou o Matheus 👋
 
-### 💻 Desenvolvedor Full Stack | Engenharia da Computação
+### 💻 Full Stack Developer | Computer Engineering Student
 
-Estudante de Engenharia da Computação na PUC-Campinas, interessado em desenvolvimento de software, sistemas, automação e tecnologia.
+Estudante de Engenharia da Computação na PUC-Campinas, interessado em desenvolvimento de software, sistemas, inteligência artificial e automação industrial.
 
-- 🔭 Trabalhando em projetos de desenvolvimento de software e aplicações.
-- 🌱 Atualmente estudando Java e Rust.
-- ⚙️ Experiência com desenvolvimento Full Stack, APIs REST e bancos de dados.
-- 🎮 Interesse em desenvolvimento de jogos, computação gráfica e modelagem 3D.
-- 🚀 Sempre buscando aprender novas tecnologias e desenvolver projetos práticos.
+- 🔭 Desenvolvendo projetos próprios e aplicações Full Stack.
+- 🌱 Atualmente estudando Rust e explorando Machine Learning.
+- ⚙️ Interesse em arquitetura de software, backend e integração de sistemas.
+- 🤖 Entusiasta de Inteligência Artificial, Machine Learning e automação.
+- 🎮 No tempo livre, gosto de jogar e trabalhar com modelagem 3D.
 
 ---
 
 ## 🛠️ Tecnologias e ferramentas
 
-### Linguagens de programação
-<div>
-  <img height="40" src="https://skillicons.dev/icons?i=js,ts,java,rust,html,css" />
-</div>
+### Linguagens
+
+\<div>   \<img height="40" src="[https://skillicons.dev/icons?i=js,ts,rust,html,css](https://skillicons.dev/icons?i=js,ts,rust,html,css)" /> \</div>
 
 ### Frontend
-<div>
-  <img height="40" src="https://skillicons.dev/icons?i=vue,nuxt,vite,tailwind" />
-</div>
 
-### Backend e banco de dados
-<div>
-  <img height="40" src="https://skillicons.dev/icons?i=nodejs,nestjs,mongodb,mysql,firebase" />
-</div>
+\<div>
+&#x20; \<img height="40" src="[https://skillicons.dev/icons?i=vue,nuxt,vite,tailwind](https://skillicons.dev/icons?i=vue,nuxt,vite,tailwind)" />
+\</div>
 
-### Ferramentas e infraestrutura
-<div>
-  <img height="40" src="https://skillicons.dev/icons?i=git,github,vscode,vercel,docker,postman" />
-</div>
+### Backend e bancos de dados
 
-### Modelagem 3D e desenvolvimento de jogos
-<div>
-  <img height="40" src="https://skillicons.dev/icons?i=blender,unreal" />
-</div>
+\<div>
+&#x20; \<img height="40" src="[https://skillicons.dev/icons?i=nodejs,nestjs,mongodb,mysql,firebase](https://skillicons.dev/icons?i=nodejs,nestjs,mongodb,mysql,firebase)" />
+\</div>
+
+### Infraestrutura e ferramentas
+
+\<div>
+&#x20; \<img height="40" src="[https://skillicons.dev/icons?i=git,github,vscode,vercel,docker,postman](https://skillicons.dev/icons?i=git,github,vscode,vercel,docker,postman)" />
+\</div>
+
+### Modelagem 3D e Game Development
+
+\<div>   \<img height="40" src="[https://skillicons.dev/icons?i=blender,unreal](https://skillicons.dev/icons?i=blender,unreal)" /> \</div>
 
 ---
 
 ## 🚀 Projetos
 
 ### Conecta
-Plataforma desenvolvida como projeto acadêmico na PUC-Campinas, com o objetivo de conectar calouros e veteranos, incentivando o acolhimento, a colaboração e o compartilhamento de conhecimento.
+
+Plataforma acadêmica desenvolvida na PUC-Campinas para conectar calouros e veteranos, incentivando acolhimento, colaboração e compartilhamento de conhecimento.
 
 **Tecnologias:** Vue 3, TypeScript, Tailwind CSS, NestJS, MongoDB e Socket.IO.
 
 ### Five Nights at ETEC
-Projeto de desenvolvimento de um jogo de terror com estética low-poly inspirada nos jogos da era PlayStation 1.
 
-Desenvolvimento de ambientes, modelagem de objetos, iluminação, materiais e otimização de desempenho.
+Jogo de terror em desenvolvimento, com estética low-poly inspirada nos jogos da era PlayStation 1.
+
+Desenvolvimento de ambientes 3D, modelagem, iluminação, materiais e otimização de desempenho.
 
 **Ferramentas:** Unreal Engine 5 e Blender.
 
 ### Factory Monitor
-Projeto de monitoramento industrial com proposta de integração entre aplicação desktop e plataforma web, explorando sistemas de monitoramento e visualização de dados industriais.
 
-**Foco:** Software, automação industrial e integração de sistemas.
+Projeto em planejamento voltado ao monitoramento industrial, com integração entre aplicação desktop e plataforma web.
 
----
-
-## 📚 Atualmente estudando
-
-- Java e Rust.
-- Arquitetura de software e desenvolvimento de APIs.
-- Sistemas e automação industrial.
-- Desenvolvimento de aplicações desktop.
-- Computação gráfica e otimização de jogos.
+**Foco:** Sistemas industriais, visualização de dados, software e automação.
 
 ---
 
-<div align="center">
+## 🧠 Áreas de interesse e aprendizado
 
-  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=magnoneves&show_icons=true&theme=dark&hide_border=true)
+- Machine Learning e Inteligência Artificial.
+- Rust e programação de sistemas.
+- Arquitetura de software e engenharia de backend.
+- Automação industrial e integração de sistemas.
+- Computação gráfica e desenvolvimento de jogos.
 
-  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=magnoneves&layout=compact&theme=dark&hide_border=true)
+---
 
-</div>
+## 📊 GitHub Statistics
+
+\<div align="center">
+
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=magnoneves&show_icons=true&theme=dark&hide_border=true](https://github-readme-stats.vercel.app/api?username=magnoneves\&show_icons=true\&theme=dark\&hide_border=true)" />
+
+&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=magnoneves&layout=compact&theme=dark&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=magnoneves\&layout=compact\&theme=dark\&hide_border=true)" />
+
+\</div>
