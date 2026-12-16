@@ -1,67 +1,81 @@
+# Olá! Eu sou o Matheus 👋
+
+### 💻 Desenvolvedor Full Stack | Engenharia da Computação
+
+Estudante de Engenharia da Computação na PUC-Campinas, interessado em desenvolvimento de software, sistemas, automação e tecnologia.
+
+- 🔭 Trabalhando em projetos de desenvolvimento de software e aplicações.
+- 🌱 Atualmente estudando Java e Rust.
+- ⚙️ Experiência com desenvolvimento Full Stack, APIs REST e bancos de dados.
+- 🎮 Interesse em desenvolvimento de jogos, computação gráfica e modelagem 3D.
+- 🚀 Sempre buscando aprender novas tecnologias e desenvolver projetos práticos.
+
+---
+
+## 🛠️ Tecnologias e ferramentas
+
+### Linguagens de programação
+<div>
+  <img height="40" src="https://skillicons.dev/icons?i=js,ts,java,rust,html,css" />
+</div>
+
+### Frontend
+<div>
+  <img height="40" src="https://skillicons.dev/icons?i=vue,nuxt,vite,tailwind" />
+</div>
+
+### Backend e banco de dados
+<div>
+  <img height="40" src="https://skillicons.dev/icons?i=nodejs,nestjs,mongodb,mysql,firebase" />
+</div>
+
+### Ferramentas e infraestrutura
+<div>
+  <img height="40" src="https://skillicons.dev/icons?i=git,github,vscode,vercel,docker,postman" />
+</div>
+
+### Modelagem 3D e desenvolvimento de jogos
+<div>
+  <img height="40" src="https://skillicons.dev/icons?i=blender,unreal" />
+</div>
+
+---
+
+## 🚀 Projetos
+
+### Conecta
+Plataforma desenvolvida como projeto acadêmico na PUC-Campinas, com o objetivo de conectar calouros e veteranos, incentivando o acolhimento, a colaboração e o compartilhamento de conhecimento.
+
+**Tecnologias:** Vue 3, TypeScript, Tailwind CSS, NestJS, MongoDB e Socket.IO.
+
+### Five Nights at ETEC
+Projeto de desenvolvimento de um jogo de terror com estética low-poly inspirada nos jogos da era PlayStation 1.
+
+Desenvolvimento de ambientes, modelagem de objetos, iluminação, materiais e otimização de desempenho.
+
+**Ferramentas:** Unreal Engine 5 e Blender.
+
+### Factory Monitor
+Projeto de monitoramento industrial com proposta de integração entre aplicação desktop e plataforma web, explorando sistemas de monitoramento e visualização de dados industriais.
+
+**Foco:** Software, automação industrial e integração de sistemas.
+
+---
+
+## 📚 Atualmente estudando
+
+- Java e Rust.
+- Arquitetura de software e desenvolvimento de APIs.
+- Sistemas e automação industrial.
+- Desenvolvimento de aplicações desktop.
+- Computação gráfica e otimização de jogos.
+
+---
+
 <div align="center">
-  <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="linkedin logo"  />
-  <img src="https://img.shields.io/static/v1?message=Instagram&logo=instagram&label=&color=E4405F&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="instagram logo"  />
-  <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="gmail logo"  />
+
+  ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=magnoneves&show_icons=true&theme=dark&hide_border=true)
+
+  ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=magnoneves&layout=compact&theme=dark&hide_border=true)
+
 </div>
-
-###
-
-<div align="center">
-  <img src="https://visitor-badge.laobi.icu/badge?page_id=magnoneves.magnoneves&left_color=navy"  />
-</div>
-
-###
-
-<h1 align="center">Seja bem-vindo 👋</h1>
-
-###
-
-<h3 align="left">👩‍💻 Sobre mim</h3>
-
-###
-
-<p align="left">Olá meu nome é Matheus.<br><br>- 🔭 Sou programador Fullstack Web.<br>- 📚 Atualmente estou aprendendo java e rust.<br>- ⚡ No meu tempo livre eu gosto de jogar e modelar 3d.</p>
-
-###
-
-<h3 align="left">🛠 Linguagens e ferramentas</h3>
-
-###
-
-<div align="left">
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rust/rust-original.svg" height="40" alt="rust logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/firebase/firebase-plain-wordmark.svg" height="40" alt="firebase logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" height="40" alt="css logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="javascript logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="mongodb logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="mysql logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="nodejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nuxtjs/nuxtjs-original.svg" height="40" alt="nuxtjs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vuejs/vuejs-original.svg" height="40" alt="vuejs logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" height="40" alt="vscode logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" height="40" alt="html5 logo"  />
-  <img width="12" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/blender/blender-original.svg" height="40" alt="blender logo"  />
-</div>
-
-###
-
-<h3 align="left">🔥   Meus status:</h3>
-
-###
-
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=magnoneves&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph"  />
-</div>
-
-###
